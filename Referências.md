@@ -2,5 +2,14 @@
 
 https://developer.mozilla.org/pt-BR/docs/Aprender
 
-• Ensino de programação online (HTML e CSS) 
-http://girls4tech.eadbox.com/ng/student/  
+• Ensino de programação online (HTML e CSS) http://girls4tech.eadbox.com/ng/student/  
+
+• Parceira Meninas Digitais http://meninas.sbc.org.br/index.php/projetos/seja-parceiro/ 
+
+• Dicas Pyladies https://brazilpyladies.gitbooks.io/handbook/content/index.html
+
+• Palestras https://www.youtube.com/watch?v=Qq9h2vVBZmQ | https://www.ted.com/talks/katharine_wilkinson_how_empowering_women_and_girls_can_help_stop_global_warming?language=pt-br
+
+• Tec. Assistiva https://unespaberta.ead.unesp.br/index.php/cursos/item/320-tapapie
+
+• Scratch https://scratch.mit.edu/projects/editor/?tutorial=getStarted
