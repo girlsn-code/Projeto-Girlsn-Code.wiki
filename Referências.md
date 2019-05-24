@@ -12,4 +12,4 @@ https://developer.mozilla.org/pt-BR/docs/Aprender
 
 • Tec. Assistiva https://unespaberta.ead.unesp.br/index.php/cursos/item/320-tapapie
 
-• Scratch https://scratch.mit.edu/projects/editor/?tutorial=getStarted
+• Scratch https://scratch.mit.edu/projects/editor/?tutorial=getStarted | https://sip.scratch.mit.edu/?fbclid=IwAR2VO2p17SJWGNQLFjLeA6YK9T6_i4ImksjZ6CqgUV6p90IGtSB284vxtBs
