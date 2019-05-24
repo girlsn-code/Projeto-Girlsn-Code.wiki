@@ -13,6 +13,7 @@
   https://scratch.mit.edu
 
 # Tutoriais & Dicas
+## Outros Grupos
 * Dicas Pyladies
   https://brazilpyladies.gitbooks.io/handbook/content/index.html
 
