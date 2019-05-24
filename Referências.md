@@ -27,7 +27,7 @@
   http://meninas.sbc.org.br/index.php/projetos/seja-parceiro/
 
 # Palestras
-* https://www.youtube.com/watch?v=Qq9h2vVBZmQ |
+* https://www.youtube.com/watch?v=Qq9h2vVBZmQ
 * https://www.ted.com/talks/katharine_wilkinson_how_empowering_women_and_girls_can_help_stop_global_warming?language=pt-br
 
 # Tecnologias Assistivas
