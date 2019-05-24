@@ -9,7 +9,6 @@
 # Linguagens de Programação
 * Made with Code
   https://www.madewithcode.com/projects/
-
 * Scratch
   https://scratch.mit.edu
 
@@ -19,7 +18,8 @@
 
 ## Scratch
 * https://scratch.mit.edu/projects/editor/?tutorial=getStarted
-* https://sip.scratch.mit.edu/?fbclid=IwAR2VO2p17SJWGNQLFjLeA6YK9T6_i4ImksjZ6CqgUV6p90IGtSB284vxtBs
+* Aprendizagem por Pares
+  https://sip.scratch.mit.edu/?fbclid=IwAR2VO2p17SJWGNQLFjLeA6YK9T6_i4ImksjZ6CqgUV6p90IGtSB284vxtBs
 
 # Parcerias
 * Parceira Meninas Digitais
