@@ -12,7 +12,8 @@
 * https://brazilpyladies.gitbooks.io/handbook/content/index.html
 
 # Parcerias
-* http://meninas.sbc.org.br/index.php/projetos/seja-parceiro/
+* Parceira Meninas Digitais
+  http://meninas.sbc.org.br/index.php/projetos/seja-parceiro/
 
 Ensino de programação online (HTML e CSS) http://girls4tech.eadbox.com/ng/student/  
 
