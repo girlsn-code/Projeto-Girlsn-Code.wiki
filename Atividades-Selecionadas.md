@@ -8,7 +8,7 @@ Exemplo de nome | https://www.madewithcode.com/projects/ | Inserir a descrição
 Scratch         | https://scratch.mit.edu | Inserir a descrição...
 
 
-## Nome da Atividade: Scratch  
+## Nome da Atividade: _Scratch_
 Link: https://scratch.mit.edu  
 Descrição da Atividade: Inserir a descrição...
 
